@@ -16,7 +16,7 @@ Image → Classify (invoice/receipt) → Extract → Validate (Pydantic) → Cle
 ## Quick Start 
 ```
 pip install pydantic groq
-replace 'YOUR_GROQ_API_KEY' in `API_KEY = "YOUR_GROQ_API_KEY" with your own groq api key
+replace 'YOUR_GROQ_API_KEY' in api_key = "YOUR_GROQ_API_KEY" with your own groq api key
 ```
 
 ## Run 
